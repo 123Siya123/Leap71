@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.pytest_cache/
+.vscode/
+.idea/
+
+# Generated meshes and VDB grids are large — regenerate from the
+# examples.  Slice PNGs are tiny and committed so reviewers can see
+# output immediately.
+output/*.stl
+output/*.obj
+output/*.vdb
+output/*.npz
